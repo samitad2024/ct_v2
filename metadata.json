@@ -1,0 +1,12 @@
+{
+  "name": "CitiScope Admin Portal",
+  "description": "National Infrastructure Management System for overseeing public infrastructure issues, technician dispatch, and geospatial monitoring.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "GIS Visualization",
+    "Incident Management",
+    "Technician Dispatch"
+  ]
+}
